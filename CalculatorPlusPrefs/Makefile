@@ -21,12 +21,12 @@ endif
 include $(THEOS_MAKE_PATH)/bundle.mk
 
 internal-stage::
-	$(ECHO_NOTHING)mkdir -p $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceLoader/Preferences$(ECHO_END)
-	$(ECHO_NOTHING)cp entry.plist $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs.plist$(ECHO_END)
-	$(ECHO_NOTHING)cp Resources/icon.png $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs.png$(ECHO_END)
-	$(ECHO_NOTHING)cp Resources/icon@2x.png $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs@2x.png$(ECHO_END)
-	$(ECHO_NOTHING)cp Resources/icon@3x.png $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs@3x.png$(ECHO_END)
-	$(ECHO_NOTHING)cp Resources/icon.png $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/CalculatorPlusPrefs.png$(ECHO_END)
-	$(ECHO_NOTHING)cp Resources/icon@2x.png $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/CalculatorPlusPrefs@2x.png$(ECHO_END)
-	$(ECHO_NOTHING)cp Resources/icon@3x.png $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/CalculatorPlusPrefs@3x.png$(ECHO_END)
-	$(ECHO_NOTHING)cp entry.plist $(THEOS_STAGING_DIR)$(THEOS_PACKAGE_INSTALL_PREFIX)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/entry.plist$(ECHO_END)
+	$(ECHO_NOTHING)mkdir -p $(THEOS_STAGING_DIR)/Library/PreferenceLoader/Preferences$(ECHO_END)
+	$(ECHO_NOTHING)cp entry.plist $(THEOS_STAGING_DIR)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs.plist$(ECHO_END)
+	$(ECHO_NOTHING)cp Resources/icon.png $(THEOS_STAGING_DIR)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs.png$(ECHO_END)
+	$(ECHO_NOTHING)cp Resources/icon@2x.png $(THEOS_STAGING_DIR)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs@2x.png$(ECHO_END)
+	$(ECHO_NOTHING)cp Resources/icon@3x.png $(THEOS_STAGING_DIR)/Library/PreferenceLoader/Preferences/CalculatorPlusPrefs@3x.png$(ECHO_END)
+	$(ECHO_NOTHING)cp Resources/icon.png $(THEOS_STAGING_DIR)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/CalculatorPlusPrefs.png$(ECHO_END)
+	$(ECHO_NOTHING)cp Resources/icon@2x.png $(THEOS_STAGING_DIR)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/CalculatorPlusPrefs@2x.png$(ECHO_END)
+	$(ECHO_NOTHING)cp Resources/icon@3x.png $(THEOS_STAGING_DIR)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/CalculatorPlusPrefs@3x.png$(ECHO_END)
+	$(ECHO_NOTHING)cp entry.plist $(THEOS_STAGING_DIR)/Library/PreferenceBundles/CalculatorPlusPrefs.bundle/entry.plist$(ECHO_END)
