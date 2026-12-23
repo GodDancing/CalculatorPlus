@@ -12,7 +12,7 @@ Thank you for your interest in contributing to **CalculatorPlus**!
 ## Development Setup
 
 ```bash
-git clone https://github.com/GodDancing/calculatorPlus.git
+git clone https://github.com/GodDancing/CalculatorPlus.git
 cd calculatorPlus
 ./setup.sh --check
 ```

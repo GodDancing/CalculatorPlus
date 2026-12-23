@@ -1,7 +1,7 @@
 # CalculatorPlus
 
-[![Platform](https://img.shields.io/badge/iOS-14.0%E2%80%9317.x-blue.svg)](https://github.com/GodDancing/calculatorPlus)
-[![Jailbreak](https://img.shields.io/badge/Jailbreak-roothide%20%7C%20rootless-orange.svg)](https://github.com/GodDancing/calculatorPlus)
+[![Platform](https://img.shields.io/badge/iOS-14.0%E2%80%9317.x-blue.svg)](https://github.com/GodDancing/CalculatorPlus)
+[![Jailbreak](https://img.shields.io/badge/Jailbreak-roothide%20%7C%20rootless-orange.svg)](https://github.com/GodDancing/CalculatorPlus)
 [![License](https://img.shields.io/badge/License-MIT%20(see%20NOTICE)-green.svg)](./NOTICE)
 
 中文 | [English](README.en.md)
