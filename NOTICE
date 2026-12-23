@@ -1,0 +1,55 @@
+NOTICE — CalculatorPlus
+=========================
+
+CalculatorPlus integrates and fixes issues from two publicly hosted upstream
+iOS tweak projects by Donato Fiore (donato-fiore):
+
+1. CalculatorHistory
+   URL: https://github.com/donato-fiore/CalculatorHistory
+   Commit: bf9efc4e4a314f5176cb30bd996d25ef6fd94fe9
+   Upstream License: None (no LICENSE file present in upstream repository)
+
+2. CalculatorConverter
+   URL: https://github.com/donato-fiore/CalculatorConverter
+   Commit: ee8238ee3aa4e082e1bce778af8e95457d85baad
+   Upstream License: None (no LICENSE file present in upstream repository)
+
+License Boundary
+----------------
+The MIT License in LICENSE applies ONLY to original code, configuration,
+documentation, and modifications created by GodDancing.
+
+Code and assets derived from CalculatorHistory and CalculatorConverter are
+NOT licensed under MIT and retain all rights of their original author.
+
+Original / New Components by GodDancing (MIT)
+---------------------------------------------
+- Makefile, control, CalculatorPlus.plist, LICENSE, NOTICE, README.md
+- src/Core/CPPaths.h, src/Core/CPPaths.m
+- src/Core/CPSettings.h, src/Core/CPSettings.m
+- src/Core/CPLocalize.h, src/Core/CPLocalize.m
+- src/Converter/CPCurrencyRateManager.h, src/Converter/CPCurrencyRateManager.m
+- CalculatorPlusPrefs/* (PreferenceBundle code and plists; excluding upstream icon assets)
+- layout/DEBIAN/postinst
+- layout/Library/Tweak Support/CalculatorPlus.bundle/zh-Hans.lproj/*
+- layout/Library/Tweak Support/CalculatorPlus.bundle/en.lproj/Localizable.strings
+- Bug fixes and integration modifications across merged files
+
+Derived from Upstream (NOT covered by MIT)
+------------------------------------------
+- include/Calculate/*
+- src/Core/Tweak.x (heavily merged and modified)
+- src/Core/DisplayValueBridge.mm, src/Core/DisplayValueBridge.swift
+- src/Core/CalculatorNumberFormatter.mm
+- src/Core/NSBundle+CalculatorUnit.h, src/Core/NSBundle+CalculatorUnit.m
+- src/Core/NSObject+SwiftIvar.h, src/Core/NSObject+SwiftIvar.m
+- src/Core/UIImage+CalculatorPlus.h, src/Core/UIImage+CalculatorPlus.m
+- src/Core/UIFont+Rounded.h, src/Core/UIFont+Rounded.m
+- src/Core/UILabel+EffectiveTextBounds.h, src/Core/UILabel+EffectiveTextBounds.m
+- src/Core/UIView+Private.h
+- src/History/*
+- src/Converter/CalculateUnits/*
+- src/Converter/CC*
+- layout/Library/Tweak Support/CalculatorPlus.bundle/LocalizableUnits.strings
+- layout/Library/Tweak Support/CalculatorPlus.bundle/en.lproj/LocalizableUnits.strings
+- CalculatorPlusPrefs/Resources/icon*.png (derived from CalculatorConverter's official package icon)

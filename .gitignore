@@ -1,0 +1,8 @@
+.DS_Store
+.theos/
+obj/
+packages/
+*.deb
+*冲突副本*
+FORK_REPORT.md
+SANITIZATION_REPORT.md
