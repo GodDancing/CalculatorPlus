@@ -1,0 +1,11 @@
+Package: com.goddancing.calculatorplus
+Name: CalculatorPlus
+Version: 1.0.6
+Architecture: iphoneos-arm
+Description: 整合计算历史记录、单位/汇率换算与设置面板的 iOS 计算器增强插件，支持多汇率源与自动清理。
+Maintainer: GodDancing
+Author: GodDancing
+Section: Tweaks
+Icon: https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.fiore.calculatorhistory, com.fiore.calculatorconverter
