@@ -4,12 +4,15 @@
 [![Jailbreak](https://img.shields.io/badge/Jailbreak-roothide%20%7C%20rootless-orange.svg)](https://github.com/GodDancing/calculatorPlus)
 [![License](https://img.shields.io/badge/License-MIT%20(see%20NOTICE)-green.svg)](./NOTICE)
 
-将 **CalculatorHistory**（计算历史记录）与 **CalculatorConverter**（单位/汇率换算）整合为单个越狱插件，修复已知崩溃、卡顿与兼容性问题，并提供独立设置面板与多汇率源支持。
+中文 | [English](README.en.md)
+
+iOS 计算器增强越狱插件，加入历史记录和单位换算。
 
 ## 功能特性
 
 - **历史记录**：记录计算公式与结果，支持点击回填、侧滑/长按复制公式或结果、删除单条或全部清空。
-- **单位与汇率换算**：支持系统 `Calculate.framework` 内置全部单位分类与货币换算，支持双向切换、搜索，以及在单位选择列表中左滑「收藏 / 取消收藏」（按分类独立置顶）。
+- **单位与汇率换算**：支持系统 `Calculate.framework` 内置全部单位分类与货币换算，支持双向切换与搜索。
+- **收藏 / 取消收藏**：在单位选择列表中左滑即可收藏或取消收藏常用单位，按分类独立置顶显示。
 - **独立设置面板**（系统设置 → CalculatorPlus）：
   - 独立开关：历史记录 / 单位换算
   - 历史记录自动清除开关（默认关闭）与手动输入保留天数（默认 30 天）
