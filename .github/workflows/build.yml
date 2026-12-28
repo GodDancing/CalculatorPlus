@@ -36,12 +36,7 @@ jobs:
           git clone --recursive --depth=1 https://github.com/roothide/theos.git "$THEOS_DIR"
 
           mkdir -p "$THEOS_DIR/sdks"
-          SDK_URL=$(curl -sL https://api.github.com/repos/theos/sdks/releases/latest | jq -r '.assets[] | select(.name == "iPhoneOS16.5.sdk.tar.xz") | .browser_download_url')
-          if [ -z "$SDK_URL" ] || [ "$SDK_URL" = "null" ]; then
-            echo "ERROR: Could not locate iPhoneOS16.5.sdk.tar.xz in theos/sdks latest release"
-            exit 1
-          fi
-          curl -sL "$SDK_URL" -o "$RUNNER_TEMP/iPhoneOS16.5.sdk.tar.xz"
+          gh release download --repo theos/sdks --pattern 'iPhoneOS16.5.sdk.tar.xz' --dir "$RUNNER_TEMP"
           tar -xJf "$RUNNER_TEMP/iPhoneOS16.5.sdk.tar.xz" -C "$THEOS_DIR/sdks"
 
           echo "THEOS=$THEOS_DIR" >> "$GITHUB_ENV"
